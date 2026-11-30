@@ -1,0 +1,47 @@
+[tool.poetry]
+name = "medicare"
+version = "0.1.0"
+description = "Mini knowledge base: chat over uploaded PDF documents (RAG)"
+authors = []
+readme = "README.md"
+packages = [{ include = "medicare", from = "src" }]
+
+[tool.poetry.dependencies]
+python = "^3.12"
+fastapi = "^0.165.0"
+uvicorn = "^0.55.0"
+python-multipart = "^0.0.34"
+streamlit = "^1.67.0"
+httpx = "^0.29.0"
+qdrant-client = "^1.20.0"
+pypdf = "^7.2.0"
+openai = "^3.60.0"
+torch = {version = "^2.15.0+cpu", source = "pytorch-cpu"}
+sentence-transformers = "^6.3.0"
+python-dotenv = "^1.2.4"
+
+
+[[tool.poetry.source]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+priority = "explicit"
+
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^9.2.0"
+ruff = "^0.17.6"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = [".claude", "task"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
