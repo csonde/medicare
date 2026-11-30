@@ -101,3 +101,11 @@ pipeline does not change; only a `/transcribe` endpoint and a TTS call are added
 ## Time spent
 
 4h
+
+## License
+
+Copyright (C) 2026 Gergely Csönde
+
+This project is licensed under the [GNU Affero General Public License v3.0 or later](LICENSE)
+(AGPL-3.0-or-later). You may use, modify and share it, provided you keep the copyright notice and
+release derivative works, including versions offered as a network service, under the same license.

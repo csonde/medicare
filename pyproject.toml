@@ -3,6 +3,7 @@ name = "medicare"
 version = "0.1.0"
 description = "Mini knowledge base: chat over uploaded PDF documents (RAG)"
 authors = []
+license = "AGPL-3.0-or-later"
 readme = "README.md"
 packages = [{ include = "medicare", from = "src" }]
 
